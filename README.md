@@ -113,3 +113,10 @@ pytest -q
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+## CI
+
+The GitHub Actions matrix (Python 3.9-3.12) config lives at `.github/ci.yml`.
+To activate it, move the file to `.github/workflows/ci.yml` (a fine-grained
+PAT cannot write to `workflows/` directly). It runs `pytest` on push and PR.
